@@ -1,0 +1,782 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+
+        /* Hero background */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.774), rgba(0, 0, 0, 0.719)), 
+                        url('bg-home.jpg') 
+                        no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .overlay {
+            height: 100%;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        .logo {
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: #e50914;
+            letter-spacing: 1px;
+        }
+
+        .logo i {
+            margin-right: 8px;
+            color: #e50914;
+        }
+
+        .signin-btn {
+            background: #e50914;
+            color: white;
+            padding: 8px 18px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        .signin-btn:hover {
+            background: #f40612;
+            transform: translateY(-2px);
+        }
+
+        /* Hero content - centered */
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transform: translateY(-40px);
+            /* background-color:black */
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            line-height: 1.2;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+        }
+
+        .hero-content h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 30px;
+            color: #f5f5f5;
+            max-width: 600px;
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            line-height: 1.6;
+        }
+
+        /* Enhanced Compact Email form */
+        .email-form {
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 7rem;
+}
+
+.form-container {
+    display: flex;
+    width: 100%;
+    background-color: transparent;
+}
+
+.email-form input {
+    flex: 1;
+    padding: 16px 20px;
+    font-size: 1rem;
+    border: none;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    height: 56px;
+    box-sizing: border-box;
+}
+
+.email-form input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.5);
+}
+
+.email-form .submit-button {
+    background-color: #e50914;
+    color: white;
+    text-decoration: none;
+    padding: 0 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    gap: 8px;
+}
+
+.email-form .submit-button:hover {
+    background-color: #f40612;
+    /* transform: translateY(-2px); */
+}
+@media (max-width: 1024px) {
+    .hero-content h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.2rem;
+    }
+
+    .email-form {
+        max-width: 90%;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+    header {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .signin-btn {
+        font-size: 0.9rem;
+        padding: 6px 14px;
+    }
+
+    .hero-content {
+        transform: none;
+        padding: 0 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .form-container {
+        flex-direction: column;
+    }
+
+    .email-form input {
+        width: 100%;
+        border-radius: 4px;
+        margin-bottom: 10px;
+    }
+
+    .email-form .submit-button {
+        width: 50%;
+        height: 48px;
+        border-radius: 4px;
+        margin: auto;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-content h2 {
+        font-size: 0.95rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+
+    .email-form {
+        margin-bottom: 3rem;
+    }
+}
+
+        
+/* Main movie section */
+.movies {
+  background-color: #000;
+  padding: 2rem 1rem;
+  width: 100%;
+}
+
+.movies h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-left: 2rem;
+}
+
+/* Container around movie list and nav buttons */
+.movie-list-container {
+  position: relative;
+  width: 90%;
+  margin: auto;
+}
+
+/* Movie card list (horizontal scroll) */
+.movie-list {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  overflow-x: auto;
+  align-items: center;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  height: 400px;
+}
+
+.movie-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Movie card */
+.movie-card {
+  height: 80%;
+  width: 18%;
+  min-width: 200px;
+  flex: 0 0 auto;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Movie number overlay */
+.movie-title {
+  font-size: 6rem;
+  color: #000;
+  position: relative;
+  top: -40%;
+  right: 7%;
+  font-weight: 900;
+  text-shadow: 3px 2px 3px white;
+}
+
+/* Hover zoom effect */
+.movie-card:hover {
+  transform: scale(1.1);
+}
+
+/* Navigation buttons */
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  z-index: 1;
+}
+
+.nav-button:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.left-button {
+  left: -40px;
+}
+
+.left-button:hover {
+  transform: translateY(-50%) translateX(10px);
+}
+
+.right-button {
+  right: -40px;
+}
+
+.right-button:hover {
+  transform: translateY(-50%) translateX(-10px);
+}
+
+/* ✅ Responsive breakpoints */
+
+/* Medium screens (tablets) — show ~3 cards */
+@media (max-width: 992px) {
+  .movie-card {
+    width: 30%;
+    min-width: 160px;
+  }
+  .movie-title {
+    font-size: 3.5rem;
+    top: -35%;
+  }
+}
+
+/* Small screens (mobile landscape) — show 2 cards */
+@media (max-width: 768px) {
+  .movie-card {
+    width: 45%;
+    min-width: 140px;
+  }
+  .movie-title {
+    font-size: 2.8rem;
+    top: -30%;
+  }
+}
+
+/* Extra small screens (mobile portrait) — still 2 cards */
+@media (max-width: 480px) {
+  .movie-card {
+    width: 47%;
+    min-width: 130px;
+  }
+  .movie-title {
+    font-size: 2rem;
+    top: -30%;
+  }
+}
+
+
+.reasons {
+    background-color: #000;
+    padding: 4rem 2rem;
+    color: #fff;
+    text-align: center;
+}
+
+.reasons h2 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    text-align: left;
+    margin-left: 4rem;
+}
+
+.reason-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: linear-gradient(135deg, #272655, #1a191b);
+    border-radius: 12px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #e0e0e0;
+    line-height: 1.5;
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+    margin-top: 1rem;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    align-self: flex-end;
+}
+
+/* ✅ TV icon */
+.tv-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23e50914" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg>');
+}
+
+/* ✅ Download icon */
+.download-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23e50914" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zm7-13l-5 5h3v6h4v-6h3l-5-5z"/></svg>');
+}
+
+/* ✅ Mobile device icon */
+.watch-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23e50914" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 1H7C5.9 1 5 1.9 5 3v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm0 18H7V5h10v14z"/></svg>');
+}
+
+/* ✅ Kids icon (smiley face) */
+.kids-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23e50914" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="15.5" cy="9.5" r="1.5"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M12 17c-2.33 0-4.31-1.46-5.11-3.5h10.22C16.31 15.54 14.33 17 12 17z"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>');
+}
+
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .reasons h2 {
+        font-size: 1.5rem;
+        text-align: left;
+    }
+
+    .card h3 {
+        font-size: 1.2rem;
+
+    }
+
+    .card p {
+        font-size: 0.95rem;
+    }
+
+    .icon {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+
+.faq-section {
+  color: white;
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: sans-serif;
+}
+
+.faq-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  text-align: left;
+  padding-left: 1rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Each FAQ item */
+.faq-item {
+  margin-bottom: 12px;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Question (button) */
+.faq-question {
+  background-color: #2d2d2d;
+  color: white;
+  width: 100%;
+  padding: 20px;
+  font-size: 1.1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.3s ease;
+}
+
+.faq-question:hover {
+  background-color: #3a3a3a;
+}
+
+.faq-question .icon {
+  font-size: 1.8rem;
+  transition: transform 0.3s ease;
+}
+
+.faq-question.active .icon {
+  transform: rotate(45deg);
+}
+
+/* Answer container */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  background-color: #1c1c1c;
+  transition: max-height 0.5s ease, padding 0.4s ease;
+  padding: 0 20px;
+  font-size: 1rem;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* When opened */
+.faq-answer.open {
+  padding: 20px 20px 25px;
+  max-height: 500px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .faq-section {
+    padding: 30px 15px;
+  }
+
+  .faq-section h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .faq-question {
+    font-size: 1rem;
+    padding: 16px;
+  }
+
+  .faq-answer {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .faq-question {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .faq-question .icon {
+    align-self: flex-end;
+  }
+
+  .faq-answer {
+    font-size: 0.9rem;
+  }
+}
+
+.email-section {
+  padding: 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+.email-section p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  max-width: 700px;
+  margin-inline: auto;
+  line-height: 1.6;
+}
+
+.email-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.email-form input {
+  flex: 1;
+  min-width: 250px;
+  padding: 0.75rem 1rem;
+  background-color: #333;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  height: 50px;
+}
+
+.email-form button {
+  padding: 0 1.5rem;
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.email-form button:hover {
+  background-color: #f40612;
+}
+
+.email-form button span {
+  font-weight: normal;
+  margin-left: 8px;
+  font-size: 1.1rem;
+}
+
+/* Responsive Behavior */
+@media (max-width: 600px) {
+  .email-form {
+    flex-direction: column;
+    align-items: stretch;
+    /* text-align: left; */
+  }
+
+  .email-form input,
+  .email-form button {
+    width: 100%;
+    border-radius: 4px;
+  }
+
+  .email-form button {
+    margin-top: 10px;
+    height: 48px;
+    width: 50%;
+  }
+}
+
+.footer-section {
+  background-color: #000;
+  color: #999;
+  padding: 2rem 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.contact-info p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  margin-left: 4rem;
+}
+
+.links-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  margin-left: 4rem;
+}
+
+.link-column {
+  min-width: 150px;
+  flex: 1;
+}
+
+.link-column a {
+  display: block;
+  color: #999;
+  text-decoration: none;
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.link-column a:hover {
+  text-decoration: underline;
+}
+
+.language-select {
+  margin-bottom: 1.5rem;
+  margin-left: 4rem;
+}
+
+.language-select select {
+  background-color: #0f0f0f;
+  color: #fff;
+  border: 1px solid #999;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23999' height='16' viewBox='0 0 24 24' width='16' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px;
+  cursor: pointer;
+}
+
+.footer-text {
+  font-size: 0.85rem;
+  color: #999;
+  line-height: 1.6;
+  margin-left: 4rem;
+}
+
+.footer-text-1 {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer-text a {
+  color: #0071eb;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* 🌐 Responsive Design */
+@media (max-width: 768px) {
+  .links-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .link-column {
+    margin-bottom: 1rem;
+  }
+
+  .language-select select {
+    width: 50%;
+  }
+}
